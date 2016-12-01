@@ -16,7 +16,7 @@ In the rare case where the language to which you are translating does not typica
 #### Fonts
 If the fonts used by the English version of the guide do not properly render the language to which you are translating, you can also modify [`static/css/overrides.css`](https://github.com/ayust/alpha-guide/blob/master/static/css/overrides.css) to change the font face to a web-safe font which renders the language properly. (If you are not familiar with CSS, assistance is available - open an issue.)
 
-#### Static content
+#### Images
 You may provide localized replacements of images in the [`static/images`](https://github.com/ayust/alpha-guide/tree/master/static/images) if desired. If you do so, please ensure that the size of the image files is similar to (or smaller than) the original versions - sometimes editing and saving a new version of an image
 can result in a significant size difference if different compression options were selected.
 
