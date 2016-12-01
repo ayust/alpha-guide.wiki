@@ -15,6 +15,9 @@ In the rare case where the language to which you are translating does not typica
 
 If the fonts used by the English version of the guide do not properly render the language to which you are translating, you can also modify [`static/css/overrides.css`](https://github.com/ayust/alpha-guide/blob/master/static/css/overrides.css) to change the font face to a web-safe font which renders the language properly. (If you are not familiar with CSS, assistance is available - open an issue.)
 
+You may also add a sentence to the note at the bottom of [`content/start/welcome.md`](https://github.com/ayust/alpha-guide/blob/master/content/start/welcome.md) telling
+people where they can provide feedback on the translation, in addition to the original guide.
+
 ### How to translate
 
 Begin by forking the repository (there is a button for this on [the repository's home page](https://github.com/ayust/alpha-guide)). Next, **create a new branch** (_not_ `master`) named
