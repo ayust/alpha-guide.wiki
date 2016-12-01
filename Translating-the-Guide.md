@@ -13,8 +13,14 @@ In general, you should restrict yourself to translating only:
 
 In the rare case where the language to which you are translating does not typically use Arabic numerals, you may also translate the `icon` parameter in the header on certain pages which is used for numbering the top-level menu items.
 
+#### Fonts
 If the fonts used by the English version of the guide do not properly render the language to which you are translating, you can also modify [`static/css/overrides.css`](https://github.com/ayust/alpha-guide/blob/master/static/css/overrides.css) to change the font face to a web-safe font which renders the language properly. (If you are not familiar with CSS, assistance is available - open an issue.)
 
+#### Static content
+You may provide localized replacements of images in the [`static/images`](https://github.com/ayust/alpha-guide/tree/master/static/images) if desired. If you do so, please ensure that the size of the image files is similar to (or smaller than) the original versions - sometimes editing and saving a new version of an image
+can result in a significant size difference if different compression options were selected.
+
+#### Translation Feedback
 You may also add a sentence to the note at the bottom of [`content/start/welcome.md`](https://github.com/ayust/alpha-guide/blob/master/content/start/welcome.md) telling
 people where they can provide feedback on the translation, in addition to the original guide.
 
