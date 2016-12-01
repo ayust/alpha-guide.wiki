@@ -1,6 +1,6 @@
 If you are interested in translating The Alpha's Guide to the Galaxy into another language, this page outlines the process for doing so. Translated versions of the guide will be hosted on a subdomain (so for example, if one were to translate the Guide into German, the result would be hosted at https://de.thealphasguide.com).
 
-**The following assumes you know how to work with Git. If you don't but would still like to contribute translations, open an issue.**
+**The following assumes you know how to work with Git. If you don't but would still like to contribute translations, [open an issue](https://github.com/ayust/alpha-guide/issues/new).**
 
 ### What to translate
 
@@ -30,9 +30,10 @@ overall content presented. (In particular, do not add editorial commentary.)
 First, make sure that your branch is pushed to your fork on GitHub (the branch selector on your
 fork should display both `master` and your `translated-XX` branch).
 
-If this is the first set of translations for the language in question, please open an Issue with
-a link to your fork of the repository and the language to which you have translated the content.
-New languages require some extra legwork to set up the new subdomain before they can be added.
+If this is the first set of translations for the language in question, please
+[open an issue (https://github.com/ayust/alpha-guide/issues/new) with a link to your fork of
+the repository and the language to which you have translated the content. New languages require
+some extra legwork to set up the new subdomain before they can be added.
 
 If this is an update to an existing language, open a pull request for your changes **against the
 correct branch** - make sure you're not asking for your changes to be merged into `master`.
