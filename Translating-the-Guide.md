@@ -13,6 +13,8 @@ In general, you should restrict yourself to translating only:
 
 In the rare case where the language to which you are translating does not typically use Arabic numerals, you may also translate the `icon` parameter in the header on certain pages which is used for numbering the top-level menu items.
 
+If the fonts used by the English version of the guide do not properly render the language to which you are translating, you can also modify [`static/css/overrides.css`](https://github.com/ayust/alpha-guide/blob/master/static/css/overrides.css) to change the font face to a web-safe font which renders the language properly. (If you are not familiar with CSS, assistance is available - open an issue.)
+
 ### How to translate
 
 Begin by forking the repository (there is a button for this on [the repository's home page](https://github.com/ayust/alpha-guide)). Next, **create a new branch** (_not_ `master`) named
