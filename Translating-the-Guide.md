@@ -1,5 +1,7 @@
 If you are interested in translating The Alpha's Guide to the Galaxy into another language, this page outlines the process for doing so. Translated versions of the guide will be hosted on a subdomain (so for example, if one were to translate the Guide into German, the result would be hosted at https://de.thealphasguide.com).
 
+**The following assumes you know how to work with Git. If you don't but would still like to contribute translations, open an issue.**
+
 ### What to translate
 
 The Guide is built via [Hugo](https://gohugo.io) from a set of Markdown documents located in the [`content`](https://github.com/ayust/alpha-guide/tree/master/content) folder of the repository. Within each document is a header section that sets parameters such as the page title, and a body section containing the actual content of the page.
