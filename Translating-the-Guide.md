@@ -31,7 +31,7 @@ First, make sure that your branch is pushed to your fork on GitHub (the branch s
 fork should display both `master` and your `translated-XX` branch).
 
 If this is the first set of translations for the language in question, please
-[open an issue (https://github.com/ayust/alpha-guide/issues/new) with a link to your fork of
+[open an issue](https://github.com/ayust/alpha-guide/issues/new) with a link to your fork of
 the repository and the language to which you have translated the content. New languages require
 some extra legwork to set up the new subdomain before they can be added.
 
