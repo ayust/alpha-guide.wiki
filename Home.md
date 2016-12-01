@@ -1,1 +1,1 @@
-Welcome to the alpha-guide wiki!
+Browse available pages using the sidebar menu.
